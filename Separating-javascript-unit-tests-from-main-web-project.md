@@ -1,0 +1,2 @@
+Javascript unit tests were separated to different project. This page has a good resources how to handle this separation:
+http://www.layerstack.net/blog/posts/setting-up-jasmine-for-an-aspnet-mvc-project
